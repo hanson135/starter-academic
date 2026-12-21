@@ -6,7 +6,7 @@ title: Henry Edison
 superuser: true
 
 # Role/position/tagline
-role: Associate Professor (Biträdande Professor) in Software Engineering
+role: Associate Professor in Software Engineering
 
 # Organizations/Affiliations to show in About widget
 organizations:
